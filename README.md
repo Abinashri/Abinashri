@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Abinashri 👋
 
-<!--
-**Abinashri/Abinashri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 ISE Student | 4th Semester (VTU)
+💻 Passionate about Web Development & Problem Solving
 
-Here are some ideas to get you started:
+## 🚀 Projects
+- Mini SQL Translator
+- Code Language Converter
+- Hand Gesture Cursor (ML)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- Java
+- JavaScript
+- HTML, CSS
+- Data Structures
+
+## 🌱 Currently Learning
+- DSA (Java)
+- Full Stack Development
+
+## 📫 Connect with me
+- GitHub: https://github.com/Abinashri
