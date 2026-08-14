@@ -1,22 +1,55 @@
-# Hi, I'm Abinashri 👋
+Hi, I'm Abinashri 👋
 
-🎓 ISE Student | 4th Semester (VTU)
-💻 Passionate about Web Development & Problem Solving
+🎓 ISE Student | 4th Year  
+💻 Aspiring Software Developer | Full Stack Development & Problem Solving  
+🚀 Passionate about building practical web applications and solving problems with Java
 
-## 🚀 Projects
-- Mini SQL Translator
-- Code Language Converter
-- Hand Gesture Cursor (ML)
+🚀 Featured Projects
 
-## 🛠️ Skills
+- ☁️ **CloudVault** — MERN-based cloud file storage application using AWS S3
+- 📅 **Smart Slots** — Adaptive University Class Scheduling Platform
+- 🔄 **Code Language Converter** — Web application for converting Java code to Python
+- 🖱️ **Hand Gesture Cursor** — Virtual mouse controlled using hand gestures
+- 🗄️ **Mini SQL Translator** — Mini SQL query translator/compiler
+
+🛠️ Technical Skills
+
+**Languages**
 - Java
 - JavaScript
-- HTML, CSS
-- Data Structures
+- Python
+- SQL
 
-## 🌱 Currently Learning
-- DSA (Java)
+Web Development**
+- HTML
+- CSS
+- React.js
+- Node.js
+- Express.js
+
+Database & Cloud**
+- MongoDB
+- MySQL
+- AWS S3
+
+Core Concepts**
+- Data Structures & Algorithms
+- OOP
+- DBMS
+- Operating Systems
+- Computer Networks
+
+Tools
+- Git
+- GitHub
+- VS Code
+
+🌱 Currently Learning
+
+- Data Structures & Algorithms using Java
 - Full Stack Development
+- Backend Development
+- Cloud Technologies
+ 📫 Connect With Me
 
-## 📫 Connect with me
-- GitHub: https://github.com/Abinashri
+- 💻 GitHub: https://github.com/Abinashri
